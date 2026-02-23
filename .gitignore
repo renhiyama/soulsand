@@ -1,0 +1,12 @@
+# All sub projects target folders
+**/target/
+
+# All sub projects build folders
+**/build/
+
+# All sub projects out folders
+**/out/
+
+# All sub projects .idea folders
+**/.idea/
+
